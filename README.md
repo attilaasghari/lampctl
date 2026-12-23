@@ -25,7 +25,7 @@ A powerful bash-based control panel for managing LAMP stack (Linux, Apache, MySQ
 
 1. **Clone the repository:**
 ```bash
-git clone https://github.com/attilaasghari/lamp-control-panel.git
+git clone https://github.com/attilaasghari/lampctl.git
 cd lamp-control-panel
 ```
 
